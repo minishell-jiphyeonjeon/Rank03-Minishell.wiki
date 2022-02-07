@@ -4,6 +4,8 @@
 
 ## [참고자료](https://github.com/minishell-jiphyeonjeon/Rank03-Minishell/wiki/%EC%B0%B8%EA%B3%A0%EC%9E%90%EB%A3%8C)
 
+## [프로젝트 보드](https://github.com/minishell-jiphyeonjeon/Rank03-Minishell/projects/2)
+
 ## 구조
 
 - 프롬프트
