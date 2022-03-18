@@ -1,1 +1,0 @@
-# [gitbook](https://scarf.gitbook.io/minishell/)
